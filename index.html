@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Nasser — Designer &amp; Front-End Developer</title>
+<meta name="description" content="Portfolio of Mohamed Nasser: web design, front-end development and motion. Selected concept works, capabilities and contact.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23111111'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%23F4F1EC' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span>View</span></div>
+
+<header class="header">
+  <a class="logo" href="#top">MN<span>©2026</span></a>
+  <p class="header-mid">Designer &amp; Front-End Developer<br><span>Cairo, Egypt — <span id="localTime">--:--</span></span></p>
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a href="#work">Work</a><a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark theme">☾</button>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-kicker reveal">Portfolio — Vol. 01 · Available for freelance &amp; internships</p>
+    <h1 class="hero-name" aria-label="Mohamed Nasser">
+      <span class="line"><span class="word">MOHAMED</span></span>
+      <span class="line"><span class="word outline">NASSER</span><span class="hero-badge">✦</span></span>
+    </h1>
+    <div class="hero-row reveal">
+      <p class="hero-sub">I design and build websites where clean typography meets motion — interfaces that feel calm, precise and alive.</p>
+      <a class="scroll-hint" href="#work">Selected work <span>↓</span></a>
+    </div>
+    <div class="hero-strip reveal" aria-hidden="true">
+      <div class="strip-track" id="stripTrack">
+        <span>Web Design — Front-End — Motion — UI Systems — Typography —&nbsp;</span><span>Web Design — Front-End — Motion — UI Systems — Typography —&nbsp;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="sec-head reveal"><span class="sec-index">(01)</span><h2>Selected Works</h2><span class="sec-note">2024 — 2026 · Concept &amp; practice projects</span></div>
+    <div class="view-toggle reveal" role="group" aria-label="Change work layout">
+      <button class="toggle active" data-view="list">List</button>
+      <button class="toggle" data-view="grid">Grid</button>
+    </div>
+
+    <div class="works list-view" id="works">
+      <article class="work reveal" tabindex="0">
+        <span class="w-num">01</span>
+        <div class="w-thumb t-a"><span class="w-art art-a">Aa</span></div>
+        <div class="w-info"><h3>Atelier Mono</h3><p>Brand site for a fictional architecture studio — oversized type, quiet grids, slow reveals.</p></div>
+        <span class="w-cat">Web Design</span><span class="w-year">2026</span><span class="w-arrow">↗</span>
+      </article>
+      <article class="work reveal" tabindex="0">
+        <span class="w-num">02</span>
+        <div class="w-thumb t-b"><span class="w-art art-b">◎</span></div>
+        <div class="w-info"><h3>Orbit Dashboard</h3><p>A finance concept dashboard with dark mode, live-feeling charts and keyboard-first navigation.</p></div>
+        <span class="w-cat">UI / Front-End</span><span class="w-year">2026</span><span class="w-arrow">↗</span>
+      </article>
+      <article class="work reveal" tabindex="0">
+        <span class="w-num">03</span>
+        <div class="w-thumb t-c"><span class="w-art art-c">POP!</span></div>
+        <div class="w-info"><h3>Popfizz Studio</h3><p>A playful studio landing page — stickers, marquees and chunky colour blocks that still load fast.</p></div>
+        <span class="w-cat">Landing Page</span><span class="w-year">2026</span><span class="w-arrow">↗</span>
+      </article>
+      <article class="work reveal" tabindex="0">
+        <span class="w-num">04</span>
+        <div class="w-thumb t-d"><span class="w-art art-d">❀</span></div>
+        <div class="w-info"><h3>Plant Parent</h3><p>E-commerce concept for plant lovers: care-level filters, gentle motion, honest product cards.</p></div>
+        <span class="w-cat">E-Commerce UI</span><span class="w-year">2025</span><span class="w-arrow">↗</span>
+      </article>
+      <article class="work reveal" tabindex="0">
+        <span class="w-num">05</span>
+        <div class="w-thumb t-e"><span class="w-art art-e">▶</span></div>
+        <div class="w-info"><h3>Bounce Festival</h3><p>Kinetic poster system and event microsite with a line-up explorer and ticket flow.</p></div>
+        <span class="w-cat">Motion / Web</span><span class="w-year">2025</span><span class="w-arrow">↗</span>
+      </article>
+      <article class="work reveal" tabindex="0">
+        <span class="w-num">06</span>
+        <div class="w-thumb t-f"><span class="w-art art-f">Pac</span></div>
+        <div class="w-info"><h3>Arcade Studies</h3><p>Browser recreations of classic arcade mechanics, rebuilt to study game feel and timing.</p></div>
+        <span class="w-cat">Creative Coding</span><span class="w-year">2024</span><span class="w-arrow">↗</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="sec-head reveal"><span class="sec-index">(02)</span><h2>About</h2><span class="sec-note">The short version</span></div>
+    <div class="about-grid">
+      <div class="portrait reveal" aria-hidden="true">
+        <span class="portrait-initials">MN</span>
+        <span class="portrait-ring"></span>
+        <span class="portrait-tag">Designer · Developer · Student</span>
+      </div>
+      <div class="about-text reveal">
+        <p class="lead">I'm Mohamed Nasser, a mathematics student at Benha University who fell for the space where design meets code.</p>
+        <p>Most of my practice lives in the browser: semantic HTML, modern CSS, vanilla JavaScript, Bootstrap layouts and small motion studies. I care about the details most people feel but never name — spacing rhythm, easing curves, the exact moment a hover answers back.</p>
+        <p>Right now I'm building a body of concept work, sharpening front-end fundamentals, and looking for internship and freelance opportunities where I can ship real pages with a real team.</p>
+        <ul class="facts">
+          <li><strong>Based in</strong><span>Egypt (Africa/Cairo)</span></li>
+          <li><strong>Studying</strong><span>Mathematics — Benha University</span></li>
+          <li><strong>Focus</strong><span>Web design · Front-end · Motion</span></li>
+          <li><strong>Status</strong><span class="status-dot">Open to opportunities</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="numbers reveal">
+      <div><strong data-count="20">0</strong><span>+ practice builds</span></div>
+      <div><strong data-count="6">0</strong><span>concept case studies</span></div>
+      <div><strong data-count="3">0</strong><span>core crafts</span></div>
+      <div><strong data-count="100">0</strong><span>% hand-coded CSS</span></div>
+    </div>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section class="section" id="capabilities">
+    <div class="sec-head reveal"><span class="sec-index">(03)</span><h2>Capabilities</h2><span class="sec-note">Tap to expand</span></div>
+    <div class="accordion" id="accordion">
+      <div class="acc-item reveal">
+        <button class="acc-head" aria-expanded="true"><span class="acc-num">01</span>Web Design<span class="acc-icon">−</span></button>
+        <div class="acc-body"><div class="acc-inner"><p>Layouts with a strong typographic spine: landing pages, portfolios and marketing sites designed mobile-first, then scaled up with intent.</p><ul class="chips"><li>Art direction</li><li>Typography</li><li>Design systems</li><li>Responsive layout</li></ul></div></div>
+      </div>
+      <div class="acc-item reveal">
+        <button class="acc-head" aria-expanded="false"><span class="acc-num">02</span>Front-End Development<span class="acc-icon">+</span></button>
+        <div class="acc-body"><div class="acc-inner"><p>Hand-written, semantic and accessible code. No page builders — every grid, filter and slider built from first principles.</p><ul class="chips"><li>HTML5</li><li>CSS3 / Grid / Flexbox</li><li>JavaScript</li><li>Bootstrap</li></ul></div></div>
+      </div>
+      <div class="acc-item reveal">
+        <button class="acc-head" aria-expanded="false"><span class="acc-num">03</span>Motion &amp; Interaction<span class="acc-icon">+</span></button>
+        <div class="acc-body"><div class="acc-inner"><p>Scroll reveals, marquees, hover states and micro-interactions that guide the eye without ever getting in its way.</p><ul class="chips"><li>Scroll animation</li><li>Micro-interactions</li><li>CSS keyframes</li><li>Reduced-motion care</li></ul></div></div>
+      </div>
+      <div class="acc-item reveal">
+        <button class="acc-head" aria-expanded="false"><span class="acc-num">04</span>Creative Coding<span class="acc-icon">+</span></button>
+        <div class="acc-body"><div class="acc-inner"><p>Small games and graphics studies — from OpenGL coursework to browser arcade experiments — where maths becomes something you can play.</p><ul class="chips"><li>Canvas</li><li>Game feel</li><li>OpenGL basics</li><li>Algorithms</li></ul></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS STRIP -->
+  <section class="section process-sec">
+    <div class="sec-head reveal"><span class="sec-index">(04)</span><h2>How I Work</h2><span class="sec-note">Simple, honest loop</span></div>
+    <ol class="process">
+      <li class="reveal"><span>01</span><h3>Study</h3><p>Look closely at great work. Name what makes it great before touching a pixel.</p></li>
+      <li class="reveal"><span>02</span><h3>Sketch</h3><p>Structure first: hierarchy, rhythm and the one idea the page must land.</p></li>
+      <li class="reveal"><span>03</span><h3>Build</h3><p>Code it by hand, responsive from the first line, motion added last.</p></li>
+      <li class="reveal"><span>04</span><h3>Refine</h3><p>Test on a real phone, tighten spacing, remove anything that shouts.</p></li>
+    </ol>
+  </section>
+</main>
+
+<!-- CONTACT / FOOTER -->
+<footer class="footer" id="contact">
+  <p class="footer-kicker reveal">Have a project, internship or just a good reference to share?</p>
+  <a class="footer-cta reveal" href="https://www.linkedin.com/in/mohamed-nasser-9588a533b" target="_blank" rel="noopener">LET'S TALK <span>↗</span></a>
+  <div class="footer-grid">
+    <div><h4>Contact</h4><a href="https://github.com/monaserr" target="_blank" rel="noopener">github.com/monaserr</a><p>Egypt — working remotely</p></div>
+    <div><h4>Menu</h4><a href="#work">Work</a><a href="#about">About</a><a href="#capabilities">Capabilities</a></div>
+    <div><h4>Elsewhere</h4><a href="https://github.com/monaserr" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/mohamed-nasser-9588a533b" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div><h4>Local time</h4><p class="big-time" id="footerTime">--:--:--</p><p>Africa/Cairo</p></div>
+  </div>
+  <div class="footer-base">
+    <p>© 2026 Mohamed Nasser — designed &amp; hand-coded. All projects shown are concept / practice work.</p>
+    <button class="to-top" id="toTop">Back to top ↑</button>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
